@@ -1,5 +1,5 @@
 # Rishi Karthikeyan 👨‍💻  
-**Data Scientist | AI Engineer | Cloud Enthusiast**  
+**Data Scientist | AI Engineer | **  
 
 🔍 **About Me**  
 ✨ I specialize in building end-to-end AI solutions, leveraging machine learning, deep learning, and cloud platforms to drive actionable insights.  
