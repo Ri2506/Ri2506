@@ -34,7 +34,6 @@
 
 ## 🎓 **Education & Certifications**  
 - 🎓 **MSc Artificial Intelligence (Heriot-Watt University)**  
-  *Expected Graduation*: 2024  
 - 🏅 **AWS Certified Machine Learning Specialist**  
 - 📜 **Deep Learning Specialization by Andrew Ng**  
 - 🛠️ **Google Professional Data Engineer**  
